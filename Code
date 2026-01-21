@@ -1,0 +1,8 @@
+
+**hello_ai.py**
+```python
+def main():
+    print("Hello AI 🤖")
+
+if __name__ == "__main__":
+    main()
